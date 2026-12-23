@@ -19,6 +19,12 @@ The boutique tracked stock, sales and supplier payments across notebooks and spr
 - **Team:** user accounts with invitations and an activity log
 - **Reports & statistics**
 
+## Interface
+
+<p align="center"><img src="assets/interface-demo.png" alt="TWINS Retail System — point of sale (demo data)" width="100%"></p>
+
+<sub>Point of sale and daily summary. Shown with demo products and figures only — no real sales, stock or customer data.</sub>
+
 ## Architecture (overview)
 ```mermaid
 flowchart LR
